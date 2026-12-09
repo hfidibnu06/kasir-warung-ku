@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/productFragment">
+
+    <fragment
+        android:id="@+id/productFragment"
+        android:name="com.example.kasirwarungku.ui.product.ProductFragment"
+        android:label="Produk" />
+
+    <fragment
+        android:id="@+id/cashierFragment"
+        android:name="com.example.kasirwarungku.ui.cashier.CashierFragment"
+        android:label="Kasir" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.kasirwarungku.ui.history.HistoryFragment"
+        android:label="Riwayat" />
+
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.example.kasirwarungku.ui.report.ReportFragment"
+        android:label="Laporan" />
+</navigation>
